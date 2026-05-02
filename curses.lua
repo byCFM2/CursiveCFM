@@ -36,9 +36,15 @@ local curses = {
 
 	sharedDebuffs = {
 		faeriefire = {},
+		sunderarmor = {},
+		exposearmor = {},
+		curseofrecklessness = {},
 	},
 	sharedDebuffGuids = {
-		faeriefire = {}, -- used for scanning for shared debuffs like faerie fire
+		faeriefire = {},
+		sunderarmor = {},
+		exposearmor = {},
+		curseofrecklessness = {}, -- used for scanning for shared debuffs like faerie fire
 	},             -- used for scanning for shared debuffs like faerie fire
 
 	-- Whitelist of mobs that can bleed (for rake tracking at client debuff cap)

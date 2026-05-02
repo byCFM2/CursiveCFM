@@ -106,8 +106,19 @@ L:RegisterTranslations("enUS", function()
 		["Not ignored"] = true,
 		["Ignored Mobs List (Enter to save)"] = true,
 		["Ignored Mobs Desc"] = "Comma separated list of strings to ignore if found in the unit name. Tokens shorter than 3 characters are ignored. If you use any of these regex characters (*+%?) it will do a regex search otherwise it will do a plain text search. So both Rift-Lost and Rift%-Lost should work.",
+
 		["Shared Faerie Fire"] = true,
 		["This will show other player's Faerie Fires and avoid trying to cast Faerie Fire on those mobs"] = true,
+		["Shared Sunder Armor"] = true,
+		["This will show other player's Sunder Armor"] = true,
+		["Shared Expose Armor"] = true,
+		["This will show other player's Expose Armor"] = true,
+		["Shared Curse of Recklessness"] = true,
+		["This will show other player's Curse of Recklessness"] = true,
+		["Shared Judgement of Wisdom"] = true,
+		["This will show other player's Judgement of Wisdom"] = true,
+		["Hide Own Debuffs"] = true,
+		["Hide your own debuffs, show only shared debuffs from other players"] = true,
 
 		-- spells
 		["Rank"] = true,
@@ -209,6 +220,7 @@ L:RegisterTranslations("enUS", function()
 
 		-- warrior
 		["rend"] = true,
+		["sunder armor"] = true,
 	}
 end)
 
@@ -322,6 +334,16 @@ L:RegisterTranslations("zhCN", function()
 		["Ignored Mobs Desc"] = "用逗号分隔的字符串列表，如果在单位名称中找到则忽略。少于3个字符的条目会被忽略。如果你使用了这些正则表达式字符(*+%?)，它将进行正则表达式搜索，否则将进行纯文本搜索。所以Rift-Lost和Rift%-Lost都应该有效.",
 		["Shared Faerie Fire"] = "共享精灵之火",
 		["This will show other player's Faerie Fires and avoid trying to cast Faerie Fire on those mobs"] = "这将显示其他玩家的精灵之火，并避免尝试在这些怪物上施放精灵之火",
+		["Shared Sunder Armor"] = "共享破甲",
+		["This will show other player's Sunder Armor"] = "这将显示其他玩家的破甲",
+		["Shared Expose Armor"] = "共享破甲",
+		["This will show other player's Expose Armor"] = "这将显示其他玩家的破甲",
+		["Shared Curse of Recklessness"] = "共享鲁莽诅咒",
+		["This will show other player's Curse of Recklessness"] = "这将显示其他玩家的鲁莽诅咒",
+		["Shared Judgement of Wisdom"] = "共享智慧审判",
+		["This will show other player's Judgement of Wisdom"] = "这将显示其他玩家的智慧审判",
+		["Hide Own Debuffs"] = "隐藏自己的减益",
+		["Hide your own debuffs, show only shared debuffs from other players"] = "隐藏自己的减益，只显示其他玩家的共享减益",
 
 		-- spells
 		["Rank"] = "等级",
@@ -423,5 +445,6 @@ L:RegisterTranslations("zhCN", function()
 
 		-- warrior
 		["rend"] = '撕裂', -- no idea if right
+		["sunder armor"] = '破甲', -- no idea if rights
 	}
 end)
