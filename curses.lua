@@ -155,6 +155,13 @@ function curses:LoadCurses()
 	-- load shared debuffs
 	curses.sharedDebuffs = getSharedDebuffs()
 
+	-- merge shared debuffs into trackedCurseIds so they can be rendered by the UI
+	for _, spells in pairs(curses.sharedDebuffs) do
+		for id, data in pairs(spells) do
+			curses.trackedCurseIds[id] = data
+		end
+	end
+
 	-- register faerie fire tracking from other players
 	if Cursive.db.profile.shareddebuffs.faeriefire then
 		if not Cursive:IsEventRegistered("SPELL_GO_OTHER") then

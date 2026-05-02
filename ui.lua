@@ -611,7 +611,11 @@ local function DisplayGuid(guid)
 			local remaining = Cursive.curses:TimeRemaining(curseData)
 			local curse = unitFrame["curse" .. curseNumber]
 			if remaining >= 0 then
-        curse:SetTexture(Cursive.curses.trackedCurseIds[curseData.spellID or 0].texture)
+        local texture = Cursive.curses.trackedCurseIds[curseData.spellID] and Cursive.curses.trackedCurseIds[curseData.spellID].texture
+        if not texture then
+          texture = Cursive.curses.trackedCurseNamesToTextures[curseName] or ""
+        end
+        curse:SetTexture(texture)
 
         if curseData["currentPlayer"] == false then
           curse:SetDesaturated(true); -- desaturate if not applied by current player
